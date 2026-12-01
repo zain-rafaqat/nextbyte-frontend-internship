@@ -10,14 +10,12 @@
 <body>
 
   <header class="site-header">
-    <div class="container">
-      <div>
-        <h1>Zain Rafaqat</h1>
-        <p class="tagline">Founder, Skipes Interactive | Frontend Web Development Intern</p>
-      </div>
+    <div class="container header-inner">
+      <p class="brand">Zain Rafaqat</p>
       <nav aria-label="Main navigation">
         <ul class="nav-list">
           <li><a href="#about">About</a></li>
+          <li><a href="#features">What I Do</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -28,11 +26,43 @@
 
   <main>
 
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <p class="hero-label">Skipes Interactive</p>
+        <h1>Hi, I'm Zain. I build games and apps.</h1>
+        <p class="hero-text">Founder of Skipes Interactive and frontend web development intern, learning to build responsive, accessible and polished interfaces.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
     <section id="about" class="section">
       <div class="container">
         <h2>About Me</h2>
         <p>I run Skipes Interactive, a small studio where I build games and apps. I am currently learning frontend web development through the NextByte Studio remote internship.</p>
         <p>My goal is to build responsive, accessible and polished user interfaces.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>What I Do</h2>
+        <div class="features-grid">
+          <article class="card">
+            <h3>Game Development</h3>
+            <p>Building puzzle and casual games under Skipes Interactive.</p>
+          </article>
+          <article class="card">
+            <h3>App Development</h3>
+            <p>Creating useful apps such as a zakat calculator and a scanner app.</p>
+          </article>
+          <article class="card">
+            <h3>Frontend Web</h3>
+            <p>Learning HTML, CSS and JavaScript to build responsive websites.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -44,14 +74,12 @@
             <h3>SlideClash</h3>
             <p>A puzzle game built under Skipes Interactive.</p>
           </article>
-
           <article class="card">
             <h3>Zakat Calculator</h3>
             <p>An app to help calculate zakat easily.</p>
           </article>
-
           <article class="card">
-            <h3>QR Scanner</h3>
+            <h3>Square Scanner</h3>
             <p>A scanner app built under Skipes Interactive.</p>
           </article>
         </div>
@@ -65,6 +93,7 @@
           <li>HTML</li>
           <li>CSS</li>
           <li>Flexbox &amp; Grid</li>
+          <li>Responsive Design</li>
           <li>Git and GitHub</li>
           <li>JavaScript (coming in Week 4)</li>
         </ul>

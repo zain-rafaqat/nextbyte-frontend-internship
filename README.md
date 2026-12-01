@@ -14,23 +14,33 @@ This repository contains my weekly work for the internship. The goal is to build
 
 ## Week 2: CSS Foundations and Layout
 
-- Added `style.css` and linked it in `index.html`
-- **Color palette:** defined as CSS variables (primary indigo, amber accent, light background, dark text)
-- **Typography:** one font stack with a consistent size scale for headings and body text
-- **Spacing:** a spacing scale (`--space-1` to `--space-5`) used across the whole page
-- **Reusable rules:** `.container`, `.card` and `.section` classes used in multiple places
-- **Flexbox:** header layout, navigation links and the skills list
-- **CSS Grid:** projects section using `repeat(auto-fit, minmax(220px, 1fr))`
+- Added `style.css` with a color palette, typography and spacing scale using CSS variables
+- Created reusable classes (`.container`, `.card`, `.section`)
+- Used Flexbox (header, navigation, skills) and CSS Grid (projects)
 
-### Page Structure
+## Week 3: Responsive Website
 
-| Element | Purpose |
-|---------|---------|
-| `header` | Name, tagline and navigation (Flexbox) |
-| `nav` | Links to page sections |
-| `main` | Main content |
-| `section` | About, Projects (Grid), Skills (Flexbox), Contact |
-| `footer` | Copyright information |
+- Turned the page into a responsive landing page: **navigation, hero section, features ("What I Do"), projects, skills, contact and footer**
+- Used a **mobile-first** approach: base styles are for phones, and media queries add layout for larger screens
+- Added call-to-action buttons in the hero section
+
+### Breakpoints
+
+| Device | Width | Layout |
+|--------|-------|--------|
+| Phone | up to 767px | Stacked header and nav, 1-column grids, stacked hero buttons |
+| Tablet | 768px and up | Header in one row, 2-column grids, buttons side by side |
+| Desktop | 1024px and up | 3-column grids, larger heading and hero spacing |
+
+### Responsive Checks
+
+Tested using browser DevTools (F12, then device toolbar):
+
+| Width | Device | Check | Result |
+|-------|--------|-------|--------|
+| 375px | Phone | No horizontal scroll, nav wraps, cards stacked | Pass |
+| 768px | Tablet | Header in one row, 2-column grids | Pass |
+| 1280px | Desktop | 3-column grids, content centered | Pass |
 
 ## Setup Steps
 
@@ -51,11 +61,14 @@ No installation or build step is needed.
 ### Week 1
 ![Week 1 desktop view](screenshots/week1-desktop.png)
 
-### Week 2: Desktop
+### Week 2
 ![Week 2 desktop view](screenshots/week2-desktop.png)
-
-### Week 2: Mobile
 ![Week 2 mobile view](screenshots/week2-mobile.png)
+
+### Week 3
+![Week 3 phone view](screenshots/week3-phone.png)
+![Week 3 tablet view](screenshots/week3-tablet.png)
+![Week 3 desktop view](screenshots/week3-desktop.png)
 
 ## Folder Structure
 
@@ -67,13 +80,16 @@ nextbyte-frontend-internship/
 └── screenshots/
     ├── week1-desktop.png
     ├── week2-desktop.png
-    └── week2-mobile.png
+    ├── week2-mobile.png
+    ├── week3-phone.png
+    ├── week3-tablet.png
+    └── week3-desktop.png
 ```
 
 ## Tools Used
 
 - HTML5
-- CSS3 (Variables, Flexbox, Grid)
+- CSS3 (Variables, Flexbox, Grid, Media Queries)
 - Git and GitHub
 - VS Code
 
@@ -83,7 +99,7 @@ nextbyte-frontend-internship/
 |------|-------|--------|
 | 1 | Semantic HTML and Setup | Done |
 | 2 | CSS Foundations and Layout | Done |
-| 3 | Responsive Website | Pending |
+| 3 | Responsive Website | Done |
 | 4 | JavaScript Interactions | Pending |
 | 5 | Multi-Page Website | Pending |
 | 6 | Accessibility and Quality | Pending |
