@@ -42,6 +42,20 @@ Tested using browser DevTools (F12, then device toolbar):
 | 768px | Tablet | Header in one row, 2-column grids | Pass |
 | 1280px | Desktop | 3-column grids, content centered | Pass |
 
+## Week 4: JavaScript Interactions
+
+Added `script.js` with four interactions:
+
+1. **Mobile navigation:** a Menu button opens and closes the nav on phones (`aria-expanded` is updated)
+2. **Theme toggle:** switches between light and dark theme, and remembers the choice using `localStorage`
+3. **FAQ accordion:** click a question to show or hide its answer
+4. **Contact form validation:** checks name (min 2 characters), email (valid format) and message (min 10 characters)
+   - Invalid input: red border and a clear error message under the field
+   - Valid input: green border
+   - Valid submit: success message (demo form, no data is sent anywhere)
+
+The page still works without JavaScript (the menu stays visible).
+
 ## Setup Steps
 
 1. Clone the repository:
@@ -70,12 +84,19 @@ No installation or build step is needed.
 ![Week 3 tablet view](screenshots/week3-tablet.png)
 ![Week 3 desktop view](screenshots/week3-desktop.png)
 
+### Week 4
+![Week 4 form errors](screenshots/week4-form-errors.png)
+![Week 4 form success](screenshots/week4-form-success.png)
+![Week 4 dark theme](screenshots/week4-dark-theme.png)
+![Week 4 mobile menu](screenshots/week4-mobile-menu.png)
+
 ## Folder Structure
 
 ```
 nextbyte-frontend-internship/
 ├── index.html
 ├── style.css
+├── script.js
 ├── README.md
 └── screenshots/
     ├── week1-desktop.png
@@ -83,13 +104,18 @@ nextbyte-frontend-internship/
     ├── week2-mobile.png
     ├── week3-phone.png
     ├── week3-tablet.png
-    └── week3-desktop.png
+    ├── week3-desktop.png
+    ├── week4-form-errors.png
+    ├── week4-form-success.png
+    ├── week4-dark-theme.png
+    └── week4-mobile-menu.png
 ```
 
 ## Tools Used
 
 - HTML5
 - CSS3 (Variables, Flexbox, Grid, Media Queries)
+- JavaScript (DOM, events, form validation, localStorage)
 - Git and GitHub
 - VS Code
 
@@ -100,7 +126,7 @@ nextbyte-frontend-internship/
 | 1 | Semantic HTML and Setup | Done |
 | 2 | CSS Foundations and Layout | Done |
 | 3 | Responsive Website | Done |
-| 4 | JavaScript Interactions | Pending |
+| 4 | JavaScript Interactions | Done |
 | 5 | Multi-Page Website | Pending |
 | 6 | Accessibility and Quality | Pending |
 | 7 | Capstone Build | Pending |

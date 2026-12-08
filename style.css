@@ -1,5 +1,5 @@
 /* ==========================================================
-   Week 3: Responsive Website (mobile-first)
+   Week 4: JavaScript Interactions (built on Week 3 responsive CSS)
    Breakpoints: tablet 768px, desktop 1024px
    ========================================================== */
 
@@ -13,6 +13,11 @@
   --color-text: #1e293b;
   --color-muted: #64748b;
   --color-border: #e2e8f0;
+  --color-alt: #eef2ff;
+  --color-heading: #3730a3;
+  --color-link: #4f46e5;
+  --color-error: #dc2626;
+  --color-success: #16a34a;
 
   --font-main: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --text-base: 1rem;
@@ -58,13 +63,13 @@ h1, h2, h3 {
 }
 
 h1 { font-size: var(--text-xxl); }
-h2 { font-size: var(--text-xl); color: var(--color-primary-dark); }
+h2 { font-size: var(--text-xl); color: var(--color-heading); }
 h3 { font-size: var(--text-lg); }
 
 p { margin: 0 0 var(--space-2); }
 
 a {
-  color: var(--color-primary);
+  color: var(--color-link);
   text-decoration: none;
 }
 
@@ -195,7 +200,7 @@ img {
 }
 
 .section:nth-of-type(odd) {
-  background-color: #eef2ff;
+  background-color: var(--color-alt);
 }
 
 /* ---------- 7. Grids (mobile: 1 column) ---------- */
@@ -213,7 +218,7 @@ img {
 
 .projects-grid h3,
 .features-grid h3 {
-  color: var(--color-primary);
+  color: var(--color-link);
 }
 
 /* ---------- 8. Skills ---------- */
@@ -225,8 +230,8 @@ img {
 
 .skills-list li {
   background-color: var(--color-surface);
-  border: 1px solid var(--color-primary);
-  color: var(--color-primary-dark);
+  border: 1px solid var(--color-link);
+  color: var(--color-heading);
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
   font-weight: 600;
@@ -244,6 +249,187 @@ img {
 
 .site-footer p { margin: 0; }
 
+/* ---------- 10. Dark theme ---------- */
+[data-theme="dark"] {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-text: #e2e8f0;
+  --color-muted: #94a3b8;
+  --color-border: #334155;
+  --color-alt: #111c33;
+  --color-heading: #a5b4fc;
+  --color-link: #a5b4fc;
+}
+
+[data-theme="dark"] .site-footer {
+  background-color: #020617;
+}
+
+/* ---------- 11. Header controls (theme toggle + menu button) ---------- */
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: var(--space-1);
+}
+
+.header-controls {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.icon-btn {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.menu-btn {
+  display: none;
+}
+
+/* Mobile nav: only hidden when JavaScript is running */
+.js .menu-btn {
+  display: inline-block;
+}
+
+.js .site-nav {
+  display: none;
+  width: 100%;
+}
+
+.js .site-nav.open {
+  display: block;
+}
+
+.js .nav-list {
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+}
+
+/* ---------- 12. Accordion (FAQ) ---------- */
+.accordion {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.accordion-item {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.accordion-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: transparent;
+  color: var(--color-text);
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.accordion-btn::after {
+  content: "+";
+  font-size: 1.4rem;
+  color: var(--color-link);
+}
+
+.accordion-btn[aria-expanded="true"]::after {
+  content: "\2212";
+}
+
+.accordion-panel {
+  padding: 0 var(--space-3) var(--space-2);
+  color: var(--color-muted);
+}
+
+.accordion-panel[hidden] {
+  display: none;
+}
+
+/* ---------- 13. Contact form ---------- */
+.contact-form {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  max-width: 600px;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.form-group label {
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-link);
+}
+
+.form-group.invalid input,
+.form-group.invalid textarea {
+  border-color: var(--color-error);
+}
+
+.form-group.valid input,
+.form-group.valid textarea {
+  border-color: var(--color-success);
+}
+
+.error-msg {
+  color: var(--color-error);
+  font-size: 0.9rem;
+  min-height: 1.2em;
+  margin: 0;
+}
+
+.form-status {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-success);
+}
+
+.contact-form .btn-primary {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
 /* ==========================================================
    TABLET (768px and up)
    ========================================================== */
@@ -258,6 +444,32 @@ img {
   .header-inner {
     flex-direction: row;
     justify-content: space-between;
+  }
+
+  .header-top {
+    display: contents;
+  }
+
+  .brand { order: 1; }
+  .site-nav { order: 2; }
+  .header-controls { order: 3; }
+
+  .js .menu-btn {
+    display: none;
+  }
+
+  .js .site-nav {
+    display: block;
+    width: auto;
+  }
+
+  .js .nav-list {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
   }
 
   .hero { padding-block: 4.5rem; }
