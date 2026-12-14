@@ -56,6 +56,32 @@ Added `script.js` with four interactions:
 
 The page still works without JavaScript (the menu stays visible).
 
+## Week 5: Multi-Page Website
+
+Split the single page into **4 linked pages** that share the same header, navigation, footer, colors, spacing and components:
+
+| Page | File | Content |
+|------|------|---------|
+| Home | `index.html` | Hero, "What I Do", call-to-action |
+| About | `about.html` | My story, skills, FAQ accordion |
+| Projects | `projects.html` | Project cards (Grid) |
+| Contact | `contact.html` | Contact details and validated form |
+
+- The current page is highlighted in the navigation (`aria-current="page"`)
+- Added a shared logo image (`images/logo.svg`) with alt text, also used as the favicon
+- `script.js` is shared by all pages; the form code only runs on the contact page
+
+### Link and Image Check
+
+Checked every internal link, anchor and image on all 4 pages:
+
+| Check | Result |
+|-------|--------|
+| Internal page links (`index`, `about`, `projects`, `contact`) point to existing files | Pass |
+| Image paths (`images/logo.svg`) exist | Pass |
+| All images have alt text | Pass |
+| In-page anchors point to existing ids | Pass |
+
 ## Setup Steps
 
 1. Clone the repository:
@@ -90,14 +116,25 @@ No installation or build step is needed.
 ![Week 4 dark theme](screenshots/week4-dark-theme.png)
 ![Week 4 mobile menu](screenshots/week4-mobile-menu.png)
 
+### Week 5
+![Week 5 home page](screenshots/week5-home.png)
+![Week 5 about page](screenshots/week5-about.png)
+![Week 5 projects page](screenshots/week5-projects.png)
+![Week 5 contact page](screenshots/week5-contact.png)
+
 ## Folder Structure
 
 ```
 nextbyte-frontend-internship/
 ├── index.html
+├── about.html
+├── projects.html
+├── contact.html
 ├── style.css
 ├── script.js
 ├── README.md
+├── images/
+│   └── logo.svg
 └── screenshots/
     ├── week1-desktop.png
     ├── week2-desktop.png
@@ -108,7 +145,11 @@ nextbyte-frontend-internship/
     ├── week4-form-errors.png
     ├── week4-form-success.png
     ├── week4-dark-theme.png
-    └── week4-mobile-menu.png
+    ├── week4-mobile-menu.png
+    ├── week5-home.png
+    ├── week5-about.png
+    ├── week5-projects.png
+    └── week5-contact.png
 ```
 
 ## Tools Used
@@ -127,7 +168,7 @@ nextbyte-frontend-internship/
 | 2 | CSS Foundations and Layout | Done |
 | 3 | Responsive Website | Done |
 | 4 | JavaScript Interactions | Done |
-| 5 | Multi-Page Website | Pending |
+| 5 | Multi-Page Website | Done |
 | 6 | Accessibility and Quality | Pending |
 | 7 | Capstone Build | Pending |
 | 8 | Final Polish and Presentation | Pending |

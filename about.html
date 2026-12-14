@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Zain Rafaqat, founder of Skipes Interactive.">
+  <title>About | Zain Rafaqat</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Runs before page paint: marks JS as available and applies saved theme */
+    document.documentElement.classList.add("js");
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme) { document.documentElement.setAttribute("data-theme", savedTheme); }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <a class="brand" href="index.html">
+          <img src="logo.svg" alt="Zain Rafaqat logo" width="32" height="32">
+          <span>Zain Rafaqat</span>
+        </a>
+        <div class="header-controls">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">Dark</button>
+          <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        </div>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <h1>About Me</h1>
+        <p>Who I am and what I am learning.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>My Story</h2>
+        <p>I run Skipes Interactive, a small studio where I build games and apps. I am currently learning frontend web development through the NextByte Studio remote internship.</p>
+        <p>My goal is to build responsive, accessible and polished user interfaces.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Flexbox &amp; Grid</li>
+          <li>Responsive Design</li>
+          <li>JavaScript (basics)</li>
+          <li>Git and GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">What is Skipes Interactive?</button>
+            <div class="accordion-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>Skipes Interactive is my small studio where I build games and apps.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">What are you learning right now?</button>
+            <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>I am learning frontend web development (HTML, CSS and JavaScript) through the NextByte Studio remote internship.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">How can I contact you?</button>
+            <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Use the contact page or send an email to zain.zr1405@gmail.com.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Zain Rafaqat | Skipes Interactive. Built for the NextByte Studio internship.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

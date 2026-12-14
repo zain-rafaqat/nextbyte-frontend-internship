@@ -1,5 +1,5 @@
 /* ==========================================================
-   Week 4: JavaScript Interactions
+   Week 4-5: JavaScript Interactions (shared by all pages)
    1. Mobile navigation toggle
    2. Dark / light theme toggle (saved in localStorage)
    3. FAQ accordion
@@ -63,6 +63,9 @@ document.querySelectorAll(".accordion-btn").forEach(function (button) {
 
 /* ---------- 4. Contact form validation ---------- */
 const form = document.getElementById("contact-form");
+
+// The form only exists on contact.html
+if (form) {
 const statusMsg = document.getElementById("form-status");
 
 const validators = {
@@ -136,3 +139,4 @@ form.addEventListener("submit", function (event) {
     group.classList.remove("valid", "invalid");
   });
 });
+}

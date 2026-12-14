@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Zain Rafaqat.">
+  <title>Contact | Zain Rafaqat</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Runs before page paint: marks JS as available and applies saved theme */
+    document.documentElement.classList.add("js");
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme) { document.documentElement.setAttribute("data-theme", savedTheme); }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <a class="brand" href="index.html">
+          <img src="logo.svg" alt="Zain Rafaqat logo" width="32" height="32">
+          <span>Zain Rafaqat</span>
+        </a>
+        <div class="header-controls">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">Dark</button>
+          <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        </div>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Send me a message or reach out directly.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Get in Touch</h2>
+        <p>Email: <a href="mailto:zain.zr1405@gmail.com">zain.zr1405@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/zain-rafaqat">github.com/zain-rafaqat</a></p>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+            <p class="error-msg" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+            <p class="error-msg" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+            <p class="error-msg" id="message-error" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Zain Rafaqat | Skipes Interactive. Built for the NextByte Studio internship.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

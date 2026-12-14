@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Zain Rafaqat, founder of Skipes Interactive and frontend web development intern.">
-  <title>Zain Rafaqat | Skipes Interactive</title>
+  <title>Home | Zain Rafaqat</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="style.css">
   <script>
     /* Runs before page paint: marks JS as available and applies saved theme */
@@ -20,7 +21,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <p class="brand">Zain Rafaqat</p>
+        <a class="brand" href="index.html">
+          <img src="logo.svg" alt="Zain Rafaqat logo" width="32" height="32">
+          <span>Zain Rafaqat</span>
+        </a>
         <div class="header-controls">
           <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">Dark</button>
           <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
@@ -28,11 +32,10 @@
       </div>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="#about">About</a></li>
-          <li><a href="#features">What I Do</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -46,17 +49,9 @@
         <h1>Hi, I'm Zain. I build games and apps.</h1>
         <p class="hero-text">Founder of Skipes Interactive and frontend web development intern, learning to build responsive, accessible and polished interfaces.</p>
         <div class="hero-buttons">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn btn-outline" href="#contact">Contact Me</a>
+          <a class="btn btn-primary" href="projects.html">View Projects</a>
+          <a class="btn btn-outline" href="contact.html">Contact Me</a>
         </div>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container">
-        <h2>About Me</h2>
-        <p>I run Skipes Interactive, a small studio where I build games and apps. I am currently learning frontend web development through the NextByte Studio remote internship.</p>
-        <p>My goal is to build responsive, accessible and polished user interfaces.</p>
       </div>
     </section>
 
@@ -80,91 +75,14 @@
       </div>
     </section>
 
-    <section id="projects" class="section">
+    <section class="section cta-band">
       <div class="container">
-        <h2>Projects</h2>
-        <div class="projects-grid">
-          <article class="card">
-            <h3>SlideClash</h3>
-            <p>A puzzle game built under Skipes Interactive.</p>
-          </article>
-          <article class="card">
-            <h3>Zakat Calculator</h3>
-            <p>An app to help calculate zakat easily.</p>
-          </article>
-          <article class="card">
-            <h3>QR Scanner</h3>
-            <p>A scanner app built under Skipes Interactive.</p>
-          </article>
+        <h2>Want to know more?</h2>
+        <p>Read about me, see what I have built, or get in touch.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="about.html">About Me</a>
+          <a class="btn btn-secondary" href="projects.html">My Projects</a>
         </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="container">
-        <h2>Skills</h2>
-        <ul class="skills-list">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>Flexbox &amp; Grid</li>
-          <li>Responsive Design</li>
-          <li>JavaScript (basics)</li>
-          <li>Git and GitHub</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="faq" class="section">
-      <div class="container">
-        <h2>FAQ</h2>
-        <div class="accordion">
-          <div class="accordion-item">
-            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">What is Skipes Interactive?</button>
-            <div class="accordion-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1" hidden>
-              <p>Skipes Interactive is my small studio where I build games and apps.</p>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">What are you learning right now?</button>
-            <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
-              <p>I am learning frontend web development (HTML, CSS and JavaScript) through the NextByte Studio remote internship.</p>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">How can I contact you?</button>
-            <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
-              <p>Use the contact form below or send an email to zain.zr1405@gmail.com.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:zain.zr1405@gmail.com">zain.zr1405@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/zain-rafaqat">github.com/zain-rafaqat</a></p>
-
-        <form class="contact-form" id="contact-form" novalidate>
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
-            <p class="error-msg" id="name-error" aria-live="polite"></p>
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
-            <p class="error-msg" id="email-error" aria-live="polite"></p>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
-            <p class="error-msg" id="message-error" aria-live="polite"></p>
-          </div>
-          <button class="btn btn-primary" type="submit">Send Message</button>
-          <p class="form-status" id="form-status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
 
