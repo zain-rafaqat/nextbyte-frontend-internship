@@ -11,13 +11,13 @@
   --color-bg: #f8fafc;
   --color-surface: #ffffff;
   --color-text: #1e293b;
-  --color-muted: #64748b;
+  --color-muted: #526074;
   --color-border: #e2e8f0;
   --color-alt: #eef2ff;
   --color-heading: #3730a3;
   --color-link: #4f46e5;
   --color-error: #dc2626;
-  --color-success: #16a34a;
+  --color-success: #15803d;
 
   --font-main: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --text-base: 1rem;
@@ -45,6 +45,11 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
 }
 
 body {
@@ -177,7 +182,7 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   font-size: 0.85rem;
-  color: var(--color-accent);
+  color: #fde68a;
   font-weight: 700;
 }
 
@@ -259,6 +264,8 @@ img {
   --color-alt: #111c33;
   --color-heading: #a5b4fc;
   --color-link: #a5b4fc;
+  --color-error: #f87171;
+  --color-success: #4ade80;
 }
 
 [data-theme="dark"] .site-footer {
@@ -268,6 +275,7 @@ img {
 /* ---------- 11. Header controls (theme toggle + menu button) ---------- */
 .header-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   width: 100%;
@@ -395,9 +403,10 @@ img {
   border-radius: 8px;
 }
 
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: none;
+.form-group input:focus-visible,
+.form-group textarea:focus-visible {
+  outline: 3px solid var(--color-link);
+  outline-offset: 2px;
   border-color: var(--color-link);
 }
 
@@ -531,9 +540,22 @@ img {
 
 /* Keyboard focus (shared by links and buttons) */
 a:focus-visible,
-button:focus-visible {
-  outline: 3px solid var(--color-accent);
+button:focus-visible,
+main:focus-visible {
+  outline: 3px solid var(--color-link);
   outline-offset: 2px;
+}
+
+main:focus-visible {
+  outline: none;
+}
+
+/* Light focus ring on the purple areas */
+.site-header a:focus-visible,
+.site-header button:focus-visible,
+.hero a:focus-visible,
+.page-banner a:focus-visible {
+  outline-color: #fde68a;
 }
 
 /* Page banner for inner pages */
@@ -582,4 +604,31 @@ button:focus-visible {
   .cta-band .hero-buttons {
     justify-content: center;
   }
+}
+
+/* ==========================================================
+   WEEK 6: Accessibility additions
+   ========================================================== */
+
+/* Skip link: hidden until focused with the keyboard */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--space-2);
+  z-index: 100;
+  background-color: var(--color-accent);
+  color: #1e293b;
+  padding: 0.6rem 1rem;
+  border-radius: 0 0 8px 8px;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 0;
+  text-decoration: none;
+}
+
+.form-note {
+  color: var(--color-muted);
+  margin-bottom: 0;
 }

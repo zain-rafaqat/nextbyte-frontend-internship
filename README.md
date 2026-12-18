@@ -82,6 +82,17 @@ Checked every internal link, anchor and image on all 4 pages:
 | All images have alt text | Pass |
 | In-page anchors point to existing ids | Pass |
 
+## Week 6: Accessibility and Quality
+
+- Added a **skip link**, `aria-current` on the active nav link, and `aria-required` on form fields
+- Made sure all controls work with the **keyboard**, with **visible focus states** (Escape closes the mobile menu)
+- Checked **heading order** (one `h1` per page, no skipped levels) and image **alt text**
+- Improved text **contrast** in light and dark theme
+- Fixed possible **layout overflow** on very small screens (header controls now wrap)
+- Respect `prefers-reduced-motion`
+- Verified no JavaScript errors, no broken links, and no accessibility violations in an automated axe-core scan
+- Full list in [QUALITY_CHECKLIST.md](QUALITY_CHECKLIST.md)
+
 ## Setup Steps
 
 1. Clone the repository:
@@ -122,6 +133,10 @@ No installation or build step is needed.
 ![Week 5 projects page](screenshots/week5-projects.png)
 ![Week 5 contact page](screenshots/week5-contact.png)
 
+### Week 6
+![Week 6 skip link and focus state](screenshots/week6-focus.png)
+![Week 6 Lighthouse scores](screenshots/week6-lighthouse.png)
+
 ## Folder Structure
 
 ```
@@ -132,6 +147,7 @@ nextbyte-frontend-internship/
 ├── contact.html
 ├── style.css
 ├── script.js
+├── QUALITY_CHECKLIST.md
 ├── README.md
 ├── images/
 │   └── logo.svg
@@ -149,7 +165,9 @@ nextbyte-frontend-internship/
     ├── week5-home.png
     ├── week5-about.png
     ├── week5-projects.png
-    └── week5-contact.png
+    ├── week5-contact.png
+    ├── week6-focus.png
+    └── week6-lighthouse.png
 ```
 
 ## Tools Used
@@ -169,7 +187,7 @@ nextbyte-frontend-internship/
 | 3 | Responsive Website | Done |
 | 4 | JavaScript Interactions | Done |
 | 5 | Multi-Page Website | Done |
-| 6 | Accessibility and Quality | Pending |
+| 6 | Accessibility and Quality | Done |
 | 7 | Capstone Build | Pending |
 | 8 | Final Polish and Presentation | Pending |
 

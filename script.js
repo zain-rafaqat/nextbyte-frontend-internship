@@ -25,6 +25,16 @@ siteNav.querySelectorAll("a").forEach(function (link) {
   });
 });
 
+// Press Escape to close the open menu and return focus to the button
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" && siteNav.classList.contains("open")) {
+    siteNav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "Menu";
+    menuToggle.focus();
+  }
+});
+
 /* ---------- 2. Theme toggle ---------- */
 const themeToggle = document.getElementById("theme-toggle");
 const root = document.documentElement;
