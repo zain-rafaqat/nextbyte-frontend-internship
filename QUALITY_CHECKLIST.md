@@ -37,7 +37,7 @@ Accessibility and quality checks for all 4 pages (`index.html`, `about.html`, `p
 
 | Page | Accessibility | Best Practices |
 |------|---------------|----------------|
-| index.html | | |
-| about.html | | |
-| projects.html | | |
-| contact.html | | |
+| index.html | 100 | 96 |
+| about.html | 100 | 96 |
+| projects.html | 100 | 96 |
+| contact.html | 100 | 96 |
