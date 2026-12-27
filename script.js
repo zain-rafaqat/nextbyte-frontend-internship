@@ -77,6 +77,7 @@ const form = document.getElementById("contact-form");
 // The form only exists on contact.html
 if (form) {
 const statusMsg = document.getElementById("form-status");
+const summary = document.getElementById("form-summary");
 
 const validators = {
   name: function (value) {
@@ -88,6 +89,10 @@ const validators = {
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (value.trim() === "") return "Please enter your email.";
     if (!emailPattern.test(value.trim())) return "Please enter a valid email, like name@example.com.";
+    return "";
+  },
+  interest: function (value) {
+    if (value === "") return "Please choose a topic.";
     return "";
   },
   message: function (value) {
@@ -110,14 +115,16 @@ function validateField(field) {
   return error === "";
 }
 
-const fields = form.querySelectorAll("input, textarea");
+const fields = form.querySelectorAll("input, select, textarea");
 
 fields.forEach(function (field) {
   field.addEventListener("blur", function () {
     validateField(field);
   });
-  field.addEventListener("input", function () {
+  const eventName = field.tagName === "SELECT" ? "change" : "input";
+  field.addEventListener(eventName, function () {
     statusMsg.textContent = "";
+    summary.hidden = true;
     if (field.closest(".form-group").classList.contains("invalid")) {
       validateField(field);
     }
@@ -142,7 +149,25 @@ form.addEventListener("submit", function (event) {
     return;
   }
 
-  // Demo only: no data is sent anywhere
+  // Demo only: no data is sent anywhere. Show a summary and an email link instead.
+  const data = {
+    name: form.elements["name"].value.trim(),
+    email: form.elements["email"].value.trim(),
+    interest: form.elements["interest"].value,
+    message: form.elements["message"].value.trim()
+  };
+
+  document.getElementById("sum-name").textContent = data.name;
+  document.getElementById("sum-email").textContent = data.email;
+  document.getElementById("sum-interest").textContent = data.interest;
+  document.getElementById("sum-message").textContent = data.message;
+
+  const mailBody = "Name: " + data.name + "\nEmail: " + data.email + "\n\n" + data.message;
+  document.getElementById("sum-mailto").href =
+    "mailto:zain.zr1405@gmail.com?subject=" + encodeURIComponent(data.interest + " from " + data.name) +
+    "&body=" + encodeURIComponent(mailBody);
+
+  summary.hidden = false;
   statusMsg.textContent = "Thank you! Your message was validated successfully (demo form).";
   form.reset();
   form.querySelectorAll(".form-group").forEach(function (group) {

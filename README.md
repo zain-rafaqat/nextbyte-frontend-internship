@@ -2,6 +2,8 @@
 
 Project repository for the **NextByte Studio Frontend Web Development** remote internship (8 weeks).
 
+**Live Demo:** https://zain-rafaqat.github.io/nextbyte-frontend-internship/
+
 ## Project Purpose
 
 This repository contains my weekly work for the internship. The goal is to build responsive, accessible and polished user interfaces using HTML, CSS and JavaScript. The project grows week by week into a complete multi-page portfolio website.
@@ -93,6 +95,26 @@ Checked every internal link, anchor and image on all 4 pages:
 - Verified no JavaScript errors, no broken links, and no accessibility violations in an automated axe-core scan
 - Full list in [QUALITY_CHECKLIST.md](QUALITY_CHECKLIST.md)
 
+## Week 7: Capstone Build
+
+Completed the responsive multi-page **portfolio website** using everything from Weeks 1 to 6.
+
+- **Clear call to action:** "Let's Work Together" button in the hero, plus call-to-action sections on the Home, About and Projects pages
+- **Working contact form demo:** name, email, topic and message with validation. On a valid submit it shows a summary of the message and a "Send with my email app" button that opens a ready-made email. No data is sent to any server, and there are no keys or private data in the code
+- **Featured projects** on the home page, and project **tags** (Game / App) on the projects page
+- **Footer navigation** on every page
+- Re-tested: no JavaScript errors, no broken links, 0 accessibility violations in an automated scan, correct heading order
+
+### Deployment
+
+Deployed as a static site with **GitHub Pages** (free):
+
+1. Repository, Settings, Pages
+2. Source: "Deploy from a branch", branch `main`, folder `/ (root)`
+3. Save and wait 1 to 2 minutes
+
+Live link: https://zain-rafaqat.github.io/nextbyte-frontend-internship/
+
 ## Setup Steps
 
 1. Clone the repository:
@@ -137,6 +159,11 @@ No installation or build step is needed.
 ![Week 6 skip link and focus state](screenshots/week6-focus.png)
 ![Week 6 Lighthouse scores](screenshots/week6-lighthouse.png)
 
+### Week 7
+![Week 7 home page](screenshots/week7-home.png)
+![Week 7 contact form summary](screenshots/week7-contact.png)
+![Week 7 live site](screenshots/week7-live.png)
+
 ## Folder Structure
 
 ```
@@ -167,7 +194,10 @@ nextbyte-frontend-internship/
     ├── week5-projects.png
     ├── week5-contact.png
     ├── week6-focus.png
-    └── week6-lighthouse.png
+    ├── week6-lighthouse.png
+    ├── week7-home.png
+    ├── week7-contact.png
+    └── week7-live.png
 ```
 
 ## Tools Used
@@ -188,7 +218,7 @@ nextbyte-frontend-internship/
 | 4 | JavaScript Interactions | Done |
 | 5 | Multi-Page Website | Done |
 | 6 | Accessibility and Quality | Done |
-| 7 | Capstone Build | Pending |
+| 7 | Capstone Build | Done |
 | 8 | Final Polish and Presentation | Pending |
 
 ## Author

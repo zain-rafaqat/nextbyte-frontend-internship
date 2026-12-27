@@ -1,5 +1,5 @@
 /* ==========================================================
-   Week 5: Multi-Page Website (builds on Weeks 2-4)
+   Week 7: Capstone portfolio (builds on Weeks 2-6)
    Breakpoints: tablet 768px, desktop 1024px
    ========================================================== */
 
@@ -393,6 +393,7 @@ img {
 }
 
 .form-group input,
+.form-group select,
 .form-group textarea {
   width: 100%;
   padding: 0.7rem 0.9rem;
@@ -404,6 +405,7 @@ img {
 }
 
 .form-group input:focus-visible,
+.form-group select:focus-visible,
 .form-group textarea:focus-visible {
   outline: 3px solid var(--color-link);
   outline-offset: 2px;
@@ -411,11 +413,13 @@ img {
 }
 
 .form-group.invalid input,
+.form-group.invalid select,
 .form-group.invalid textarea {
   border-color: var(--color-error);
 }
 
 .form-group.valid input,
+.form-group.valid select,
 .form-group.valid textarea {
   border-color: var(--color-success);
 }
@@ -631,4 +635,77 @@ main:focus-visible {
 .form-note {
   color: var(--color-muted);
   margin-bottom: 0;
+}
+
+/* ==========================================================
+   WEEK 7: Capstone additions
+   ========================================================== */
+
+/* Project / feature tags */
+.card .tag {
+  display: inline-block;
+  margin-bottom: var(--space-1);
+  padding: 0.15rem 0.7rem;
+  border: 1px solid var(--color-link);
+  border-radius: 999px;
+  color: var(--color-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.section-link {
+  margin: var(--space-3) 0 0;
+  text-align: center;
+}
+
+/* Footer links */
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1) var(--space-3);
+}
+
+.footer-links a {
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.site-footer a:focus-visible {
+  outline-color: #fde68a;
+}
+
+/* Form summary shown after a valid submit */
+.form-summary {
+  margin-top: var(--space-3);
+  max-width: 600px;
+}
+
+.form-summary p {
+  color: var(--color-muted);
+}
+
+.summary-list {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0 0 var(--space-2);
+}
+
+.summary-list dt {
+  font-weight: 700;
+  margin-top: var(--space-1);
+}
+
+.summary-list dd {
+  margin: 0;
+  white-space: pre-wrap;
 }
